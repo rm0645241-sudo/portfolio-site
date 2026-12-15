@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DevFolio – Web Development Internship Final Project</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- ===== Semantic HTML ===== -->
+<header>
+ <div class="wrap nav">
+  <a class="logo" href="#home">Dev<span>Folio</span></a>
+  <nav id="nav" aria-label="Main navigation">
+   <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#tasks-section">Tasks</a></li>
+    <li><a href="#contact">Contact</a></li>
+   </ul>
+  </nav>
+  <div class="tools">
+   <button class="btn ghost sm" id="themeBtn" aria-label="Toggle dark mode">Dark mode</button>
+   <button class="btn sm" id="menuBtn" aria-label="Open menu" aria-expanded="false">Menu</button>
+  </div>
+ </div>
+</header>
+
+<main>
+ <section id="home" class="wrap hero">
+  <div>
+   <h1>Hi, I'm <span id="name">Your Name</span>. I build responsive websites.</h1>
+   <p>This is my final project from a six-week web development internship, built with HTML, CSS and JavaScript, and tracked with Git and GitHub.</p>
+   <div class="cta"><a class="btn" href="#projects">See my projects</a><a class="btn ghost" href="#contact">Get in touch</a></div>
+  </div>
+  <aside class="card" aria-label="Quick facts">
+   <div class="typed" id="typed" aria-live="polite"></div>
+   <div class="stat"><span>Projects</span><strong id="statProjects">0</strong></div>
+   <div class="stat"><span>Skills</span><strong id="statSkills">0</strong></div>
+  </aside>
+ </section>
+
+ <section id="about" class="wrap">
+  <h2>About me</h2>
+  <p class="sub" id="aboutText"></p>
+ </section>
+
+ <section id="skills" class="wrap">
+  <h2>Skills</h2>
+  <p class="sub">What I practised over six weeks of the internship.</p>
+  <div class="skills" id="skillGrid"></div>
+ </section>
+
+ <section id="projects" class="wrap">
+  <h2>Projects</h2>
+  <p class="sub">Search by title or filter by category.</p>
+  <div class="controls">
+   <input type="search" id="search" placeholder="Search projects" aria-label="Search projects">
+   <div id="filters" role="group" aria-label="Filter projects"></div>
+  </div>
+  <div class="projects" id="projectGrid"></div>
+ </section>
+
+ <section id="tasks-section" class="wrap todo">
+  <h2>Learning task manager</h2>
+  <p class="sub">Add, edit, complete and delete tasks. A small demo of DOM manipulation and events.</p>
+  <div class="card">
+   <form id="taskForm">
+    <input type="text" id="taskInput" placeholder="e.g. Push project to GitHub" aria-label="New task" required>
+    <button class="btn" type="submit" id="taskSubmit">Add task</button>
+   </form>
+   <ul id="tasks"></ul>
+   <p class="count" id="taskCount"></p>
+  </div>
+ </section>
+
+ <section id="contact" class="wrap">
+  <h2>Contact</h2>
+  <div class="contact">
+   <p class="sub">Have a question or an opportunity? Send a message. All fields are checked before sending.</p>
+   <form id="contactForm" class="card" novalidate>
+    <label for="cName">Name</label>
+    <input class="field" id="cName" type="text" autocomplete="name">
+    <div class="err" id="eName"></div>
+    <label for="cEmail">Email</label>
+    <input class="field" id="cEmail" type="email" autocomplete="email">
+    <div class="err" id="eEmail"></div>
+    <label for="cMsg">Message</label>
+    <textarea class="field" id="cMsg" rows="4"></textarea>
+    <div class="err" id="eMsg"></div>
+    <button class="btn" type="submit">Send message</button>
+    <div id="ok" role="status"></div>
+   </form>
+  </div>
+ </section>
+</main>
+<footer><p>&copy; <span id="year"></span> DevFolio. Built for the Web Development Internship final project.</p></footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
